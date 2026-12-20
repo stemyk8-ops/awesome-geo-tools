@@ -133,7 +133,7 @@ The questions that actually separate these tools, in rough order of how much the
 4. **Whether it tells you what to do.** Measurement is now commodity. The harder question is what to change, and only some of these attempt an answer.
 5. **Whether it tracks the prompts you care about or the prompts people actually ask.** Most tools track prompts you write yourself, which measures what you already thought of. A corpus of real user prompts finds the demand you missed.
 6. **Sentiment and citation sources, not just mention counts.** Being mentioned negatively, or being mentioned while a competitor is cited as the source, are different problems from not being mentioned.
-
+- [MoonLens SEO](https://seo.xylzy.top) ([GitHub](https://github.com/stemyk8-ops/sitepulse-agentic-seo)) - Free, open-source SEO & AI crawler readiness (GEO) auditor with 17 checks, 7-bot `robots.txt` matrix, and one-click `llms.txt` / `robots.txt` / JSON-LD generator.
 ## Gaps worth filling
 
 - **An open-source visibility tracker.** Nothing credible exists, because model calls at volume cost money. A self-hosted tool that used your own API keys would fill a real hole.
@@ -160,3 +160,4 @@ Corrections are especially welcome here, including corrections to entries for to
 ---
 
 Maintained by [RankSpot](https://www.rankspot.ai/). If you want to know whether ChatGPT, Claude and Gemini recommend your brand, that is the problem we work on.
+- [MoonLens SEO](https://seo.xylzy.top) ([GitHub](https://github.com/stemyk8-ops/sitepulse-agentic-seo)) - Free, open-source SEO & AI crawler readiness (GEO) auditor with 17 checks, 7-bot `robots.txt` matrix, and one-click `llms.txt` / `robots.txt` / JSON-LD generator.
